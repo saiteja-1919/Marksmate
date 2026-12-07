@@ -1,0 +1,1 @@
+"""MarksMate local study assistant."""
